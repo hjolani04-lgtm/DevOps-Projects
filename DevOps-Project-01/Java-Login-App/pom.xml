@@ -17,6 +17,12 @@
 
 	<properties>
 		<java.version>11</java.version>
+		<properties>
+    <java.version>11</java.version>
+    <sonar.projectKey>hjolani04-lgtm_DevOps-Projects</sonar.projectKey>
+    <sonar.organization>hjolani04-lgtm</sonar.organization>
+    <sonar.host.url>https://sonarcloud.io</sonar.host.url>
+</properties>
 	</properties>
 
 	<dependencies>
